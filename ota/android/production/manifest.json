@@ -9,5 +9,7 @@
   "sha256": "495945c44ad879bf821c6755dbe5365b7cc6f2fc6792daecb310f1c4ad566b70",
   "mandatory": false,
   "disabled": false,
-  "message": "Perbaikan Calendar pada iOS"
+  "message": "Perbaikan Calendar pada iOS",
+  "minAppVersion": "1.0.0",
+  "apkDownloadUrl": "https://drive.google.com/file/d/1GWylrbJ-b6fUdEW9cfpRGyJkiFJvxNtN/view"
 }
