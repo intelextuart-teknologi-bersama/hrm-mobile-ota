@@ -1,15 +1,13 @@
 {
   "platform": "android",
   "channel": "production",
-  "runtimeVersion": "android-1.1.0-hermes-rn081",
-  "version": 38,
-  "updateId": "ota-android-production-v38",
-  "createdAt": "2026-10-02T10:20:34Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v38.zip",
-  "sha256": "495945c44ad879bf821c6755dbe5365b7cc6f2fc6792daecb310f1c4ad566b70",
+  "runtimeVersion": "android-1.1.1-hermes-rn081",
+  "version": 39,
+  "updateId": "ota-android-production-v39",
+  "createdAt": "2026-10-20T16:52:58Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v39.zip",
+  "sha256": "72e76e5c84d61200e40867fd9988c5e71de1c0f884436c431c1026da0ca697d1",
   "mandatory": false,
   "disabled": false,
-  "message": "Perbaikan Calendar pada iOS",
-  "minAppVersion": "1.0.0",
-  "apkDownloadUrl": "https://drive.google.com/file/d/1GWylrbJ-b6fUdEW9cfpRGyJkiFJvxNtN/view"
+  "message": "Perbaikan fitur requests"
 }
