@@ -2,12 +2,12 @@
   "platform": "android",
   "channel": "production",
   "runtimeVersion": "android-1.1.1-hermes-rn081",
-  "version": 39,
-  "updateId": "ota-android-production-v39",
-  "createdAt": "2026-10-20T16:52:58Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v39.zip",
-  "sha256": "72e76e5c84d61200e40867fd9988c5e71de1c0f884436c431c1026da0ca697d1",
+  "version": 40,
+  "updateId": "ota-android-production-v40",
+  "createdAt": "2026-10-21T18:54:48Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v40.zip",
+  "sha256": "44859dd906c9e4d08acbb1c2dbf849c0c73184a336d2ea47ec7acb7ce6fe6fbf",
   "mandatory": false,
   "disabled": false,
-  "message": "Perbaikan fitur requests"
+  "message": "Update approver features and others"
 }
