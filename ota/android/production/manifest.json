@@ -2,12 +2,12 @@
   "platform": "android",
   "channel": "production",
   "runtimeVersion": "android-1.1.1-hermes-rn081",
-  "version": 40,
-  "updateId": "ota-android-production-v40",
-  "createdAt": "2026-10-21T18:54:48Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v40.zip",
-  "sha256": "44859dd906c9e4d08acbb1c2dbf849c0c73184a336d2ea47ec7acb7ce6fe6fbf",
+  "version": 41,
+  "updateId": "ota-android-production-v41",
+  "createdAt": "2026-11-06T07:27:45Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v41.zip",
+  "sha256": "eadb4da3d352cfe484217ae92dba67ac8ceefa521350d4cb0ffee42b8fbb735a",
   "mandatory": false,
   "disabled": false,
-  "message": "Update approver features and others"
+  "message": "Fixing bugs"
 }
