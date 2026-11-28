@@ -2,12 +2,12 @@
   "platform": "android",
   "channel": "production",
   "runtimeVersion": "android-1.1.1-hermes-rn081",
-  "version": 41,
-  "updateId": "ota-android-production-v41",
-  "createdAt": "2026-11-06T07:27:45Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v41.zip",
-  "sha256": "eadb4da3d352cfe484217ae92dba67ac8ceefa521350d4cb0ffee42b8fbb735a",
+  "version": 42,
+  "updateId": "ota-android-production-v42",
+  "createdAt": "2026-11-28T09:49:15Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v42.zip",
+  "sha256": "10ee756a72a179a963d4f76ee7acdbf2451277bf1113a64b50bdb592ac9c4174",
   "mandatory": false,
   "disabled": false,
-  "message": "Fixing bugs"
+  "message": "Perbaikan Mengenai Jadwal Kerja"
 }

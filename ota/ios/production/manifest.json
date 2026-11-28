@@ -2,12 +2,12 @@
   "platform": "ios",
   "channel": "production",
   "runtimeVersion": "ios-1.1.1-hermes-rn081",
-  "version": 41,
-  "updateId": "ota-ios-production-v41",
-  "createdAt": "2026-11-06T07:29:03Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/ios/production/bundles/ota-ios-production-v41.zip",
-  "sha256": "d1cdc3d867b996f942e4844bb21b61cf26ab2b6ddc69ccc3a00cd93e58fa2c6b",
+  "version": 42,
+  "updateId": "ota-ios-production-v42",
+  "createdAt": "2026-11-28T09:50:55Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/ios/production/bundles/ota-ios-production-v42.zip",
+  "sha256": "76de2891170bfbe99b8874b9a338a221892142568a2b237641e14b1fe54845c2",
   "mandatory": false,
   "disabled": false,
-  "message": "Fixing bugs"
+  "message": "Perbaikan Mengenai Jadwal Kerja"
 }
