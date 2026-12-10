@@ -2,12 +2,12 @@
   "platform": "ios",
   "channel": "production",
   "runtimeVersion": "ios-1.1.1-hermes-rn081",
-  "version": 43,
-  "updateId": "ota-ios-production-v43",
-  "createdAt": "2026-12-09T17:52:08Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/ios/production/bundles/ota-ios-production-v43.zip",
-  "sha256": "0545fd168a85412507c28d8fa2f59904da25c688553928c77a4da852b5f792a0",
+  "version": 44,
+  "updateId": "ota-ios-production-v44",
+  "createdAt": "2026-12-10T12:38:49Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/ios/production/bundles/ota-ios-production-v44.zip",
+  "sha256": "82eb4d6453fed9c8b9578f02bf0321d6967afddeb7972ac6f7c53c5ca38d3526",
   "mandatory": false,
   "disabled": false,
-  "message": "Update Jadwal Shift dan Presensi"
+  "message": "Update Attendance Bugs"
 }

@@ -2,12 +2,12 @@
   "platform": "android",
   "channel": "production",
   "runtimeVersion": "android-1.1.1-hermes-rn081",
-  "version": 43,
-  "updateId": "ota-android-production-v43",
-  "createdAt": "2026-12-09T17:50:13Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v43.zip",
-  "sha256": "23fbf150a5445d0a35f80908fe39bd574eae51b913899fbd9c881bf73555a151",
+  "version": 44,
+  "updateId": "ota-android-production-v44",
+  "createdAt": "2026-12-10T12:37:18Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v44.zip",
+  "sha256": "ab2fc5ab8b286f40b12d1cbcf8e46107475f352b3b2d4b59dc010d8746182551",
   "mandatory": false,
   "disabled": false,
-  "message": "Update Jadwal Shift dan Presensi"
+  "message": "Update Attendance Bugs"
 }
