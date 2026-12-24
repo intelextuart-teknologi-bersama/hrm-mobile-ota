@@ -9,5 +9,8 @@
   "sha256": "9958e3e720e522168632b331cd6b4aa391187c1c47628600083911ad08e1ea7a",
   "mandatory": false,
   "disabled": false,
-  "message": "Update Training Materials"
+  "message": "Update Training Materials",
+  "minAppVersion": "1.1.2",
+  "apkDownloadUrl": "https://apk-app.arsitekhijau.com/HRM_Arsitekhijau_1.1.2.apk",
+  "apkSha256": "8305c0131c6261bd55e455e443277c37c4dbc92b74a0b567d11302e2cb2a5e8b"
 }
