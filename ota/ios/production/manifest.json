@@ -2,12 +2,12 @@
   "platform": "ios",
   "channel": "production",
   "runtimeVersion": "ios-1.1.2-hermes-rn081",
-  "version": 47,
-  "updateId": "ota-ios-production-v47",
-  "createdAt": "2026-12-24T05:11:32Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/ios/production/bundles/ota-ios-production-v47.zip",
-  "sha256": "5198cb312defa02183f8de5671edf8445032678322707e9b4c47489cd80c3327",
+  "version": 48,
+  "updateId": "ota-ios-production-v48",
+  "createdAt": "2026-12-24T11:01:34Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/ios/production/bundles/ota-ios-production-v48.zip",
+  "sha256": "6281ca2c89e4f281e17a1e4d4edbe8279d01067722ab00e81b6fe183e048e2cd",
   "mandatory": false,
   "disabled": false,
-  "message": "Update Training Materials"
+  "message": "Fix some major bugs"
 }
