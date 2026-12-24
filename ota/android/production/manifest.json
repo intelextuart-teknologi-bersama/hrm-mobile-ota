@@ -1,12 +1,12 @@
 {
   "platform": "android",
   "channel": "production",
-  "runtimeVersion": "android-1.1.2-hermes-rn081",
-  "version": 45,
-  "updateId": "ota-android-production-v45",
-  "createdAt": "2026-12-24T04:54:32Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v45.zip",
-  "sha256": "d2aaef1ca76ba3dd1456795cb18a3e50d2fe893ac9f12f8c9459df5be92e18c0",
+  "runtimeVersion": "android-1.1.1-hermes-rn081",
+  "version": 46,
+  "updateId": "ota-android-production-v46",
+  "createdAt": "2026-12-24T05:02:45Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v46.zip",
+  "sha256": "4baa0ab1e1818faa69cf53cf686164e54ac061afa9cc9bbc44ae96184b01f2eb",
   "mandatory": false,
   "disabled": false,
   "message": "Training Material Update"
