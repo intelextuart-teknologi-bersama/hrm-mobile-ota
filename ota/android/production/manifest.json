@@ -2,12 +2,12 @@
   "platform": "android",
   "channel": "production",
   "runtimeVersion": "android-1.1.1-hermes-rn081",
-  "version": 44,
-  "updateId": "ota-android-production-v44",
-  "createdAt": "2026-12-10T12:37:18Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v44.zip",
-  "sha256": "ab2fc5ab8b286f40b12d1cbcf8e46107475f352b3b2d4b59dc010d8746182551",
+  "version": 45,
+  "updateId": "ota-android-production-v45",
+  "createdAt": "2026-12-24T04:54:32Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/android/production/bundles/ota-android-production-v45.zip",
+  "sha256": "d2aaef1ca76ba3dd1456795cb18a3e50d2fe893ac9f12f8c9459df5be92e18c0",
   "mandatory": false,
   "disabled": false,
-  "message": "Update Attendance Bugs"
+  "message": "Training Material Update"
 }
