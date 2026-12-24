@@ -1,7 +1,7 @@
 {
   "platform": "ios",
   "channel": "production",
-  "runtimeVersion": "ios-1.1.1-hermes-rn081",
+  "runtimeVersion": "ios-1.1.2-hermes-rn081",
   "version": 45,
   "updateId": "ota-ios-production-v45",
   "createdAt": "2026-12-24T04:55:58Z",
