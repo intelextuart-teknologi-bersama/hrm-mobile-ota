@@ -9,5 +9,7 @@
   "sha256": "bfdc72a7128af30c4ac7001d8044af7bb94f348db2a680745578a8ab0def5d2c",
   "mandatory": false,
   "disabled": false,
-  "message": "Bug Fixing, Enhance UIs and Much More"
+  "message": "Bug Fixing, Enhance UIs and Much More",
+  "minAppVersion": "1.1.2",
+  "iosDownloadUrl": "https://testflight.apple.com/join/bB1rDUtF"
 }
