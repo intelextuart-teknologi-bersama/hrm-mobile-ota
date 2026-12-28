@@ -2,12 +2,12 @@
   "platform": "ios",
   "channel": "production",
   "runtimeVersion": "ios-1.1.2-hermes-rn081",
-  "version": 48,
-  "updateId": "ota-ios-production-v48",
-  "createdAt": "2026-12-24T11:01:34Z",
-  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/ios/production/bundles/ota-ios-production-v48.zip",
-  "sha256": "6281ca2c89e4f281e17a1e4d4edbe8279d01067722ab00e81b6fe183e048e2cd",
+  "version": 49,
+  "updateId": "ota-ios-production-v49",
+  "createdAt": "2026-12-28T18:57:05Z",
+  "bundleUrl": "https://intelextuart-teknologi-bersama.github.io/hrm-mobile-ota/ota/ios/production/bundles/ota-ios-production-v49.zip",
+  "sha256": "bfdc72a7128af30c4ac7001d8044af7bb94f348db2a680745578a8ab0def5d2c",
   "mandatory": false,
   "disabled": false,
-  "message": "Fix some major bugs"
+  "message": "Bug Fixing, Enhance UIs and Much More"
 }
